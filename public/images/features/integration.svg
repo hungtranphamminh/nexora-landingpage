@@ -1,0 +1,14 @@
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Black Hole 3" clip-path="url(#clip0_1_1585)">
+<circle id="Vector" cx="9.99998" cy="10" r="1.66667" fill="#0684F9" stroke="#0684F9" stroke-width="1.5"/>
+<path id="Vector_2" opacity="0.5" d="M10 8.33337C14.1667 8.33337 13.8333 18.3334 7.5 18.3334" stroke="#0684F9" stroke-width="1.5" stroke-linecap="round"/>
+<path id="Vector_3" opacity="0.5" d="M10.2596 11.6666C6.09292 11.6666 6.42625 1.66663 12.7596 1.66663" stroke="#0684F9" stroke-width="1.5" stroke-linecap="round"/>
+<path id="Vector_4" opacity="0.5" d="M8.33331 10.2596C8.33331 6.09298 18.3333 6.42631 18.3333 12.7596" stroke="#0684F9" stroke-width="1.5" stroke-linecap="round"/>
+<path id="Vector_5" opacity="0.5" d="M11.6667 10C11.6667 14.1667 1.66669 13.8333 1.66669 7.5" stroke="#0684F9" stroke-width="1.5" stroke-linecap="round"/>
+</g>
+<defs>
+<clipPath id="clip0_1_1585">
+<rect width="20" height="20" fill="white"/>
+</clipPath>
+</defs>
+</svg>
