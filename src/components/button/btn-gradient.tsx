@@ -14,7 +14,7 @@ const BtnGradient = ({
       target="_blank"
       className={`${className} p-[2px] rounded-[10px] h-[36px] bg-launch-app group`}
     >
-      <span className="bg-[#0E121B] group-hover:bg-[#fff] group-hover:text-black transition-all ease-linear duration-100 flex items-center justify-center h-full text-sm font-medium font-inter rounded-lg text-white">
+      <span className="bg-[#0E121B] group-hover:bg-[#fff] group-hover:text-black transition-all ease-linear duration-100 flex items-center justify-center h-full text-sm font-medium  rounded-lg text-white">
         {title}
       </span>
     </Link>

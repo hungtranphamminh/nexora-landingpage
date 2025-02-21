@@ -61,7 +61,7 @@ const KeyFeature = () => {
             </p>
           </div>
           <div className="w-full lg:w-[600px] my-4 lg:my-0">
-            <p className="text-[#666] font-inter text-sm font-normal text-center">
+            <p className="text-[#666]  text-sm font-normal text-center">
               Create, launch, and profit from your AI apps effort in minutes -
               no coding needed, with full security and decentralization through
               blockchain integration.
@@ -87,7 +87,7 @@ const KeyFeature = () => {
                 <div className="px-8 pb-8 mt-6">
                   {/* title */}
                   <div className="w-full flex items-center justify-between">
-                    <p className="text-[#0E121B] text-[20px] leading-none font-semibold font-inter tracking-[-0.4px]">
+                    <p className="text-[#0E121B] text-[20px] leading-none font-semibold  tracking-[-0.4px]">
                       {product.title}
                     </p>
                     <div
@@ -108,7 +108,7 @@ const KeyFeature = () => {
                     </div>
                   </div>
                   {/* desc */}
-                  <p className="text-[#666] text-base font-normal font-inter mt-4">
+                  <p className="text-[#666] text-base font-normal  mt-4">
                     {product.des}
                   </p>
                 </div>

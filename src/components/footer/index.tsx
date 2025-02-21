@@ -13,7 +13,7 @@ import Link from "next/link";
 
 const Footer = () => {
   const chainLinks: FooterLink[] = [
-    { href: "#about", label: "About Xetra" },
+    { href: "#about", label: "About Nexora" },
     { href: "#features", label: "Key Features" },
     {
       href: "#products",
@@ -69,7 +69,7 @@ const Footer = () => {
             <Image src={logoFooter} alt="logo" />
           </div>
           <div className="w-full lg:w-fit px-4 lg:px-0">
-            <div className="grid grid-cols-3 lg:grid-cols-4 gap-4 lg:gap-[120px] font-inter">
+            <div className="grid grid-cols-3 lg:grid-cols-4 gap-4 lg:gap-[120px] ">
               {/* Our Chain Section */}
               <div>
                 <h2 className="text-[#666] font-semibold mb-2 text-sm font-chakra_petch">
@@ -101,7 +101,7 @@ const Footer = () => {
                         href={link.href}
                         rel="noreferrer"
                         target="_blank"
-                        className="hover:text-[#FF6600] transition-colors py-2 text-[#D8D8D8]"
+                        className="hover:text-[#FF6600] transition-colors py-2  text-[#D8D8D8]"
                       >
                         {link.label}
                       </Link>
@@ -121,7 +121,7 @@ const Footer = () => {
                       <Link
                         href={link.href}
                         target="_blank"
-                        className="hover:text-[#FF6600] transition-colors py-2 text-[#D8D8D8]"
+                        className="hover:text-[#FF6600] transition-colors py-2  text-[#D8D8D8]"
                       >
                         {link.label}
                       </Link>
@@ -154,13 +154,13 @@ const Footer = () => {
             </div>
             <button
               onClick={backToTop}
-              className="bg-white text-black px-4 py-2 rounded-lg font-inter text-sm font-semibold ml-auto block w-fit mt-6"
+              className="bg-white text-black px-4 py-2 rounded-lg  text-sm font-semibold ml-auto block w-fit mt-6"
             >
               Back to top
             </button>
           </div>
         </section>
-        <p className="py-4 text-center border-t-[1px] border-[#E1E4EA1A] mt-8 text-sm font-normal font-inter text-[#666]">
+        <p className="py-4 text-center border-t-[1px] border-[#E1E4EA1A] mt-8 text-sm font-normal  text-[#666]">
           ©️ 2024 Nexora. All Rights Reserved.
         </p>
       </section>

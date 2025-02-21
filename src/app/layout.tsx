@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
-import localFont from "next/font/local";
 import Head from "next/head";
 import { Inter, Chakra_Petch } from "next/font/google";
 import "./globals.css";
-import AppWalletProvider from "@/providers/wallet.provider";
-import { Suspense } from "react";
+import localFont from "next/font/local";
 
 export const metadata: Metadata = {
   // metadataBase: new URL("https://dashboard.cellprotocol.science/"),
@@ -18,6 +16,11 @@ export const metadata: Metadata = {
     // url: new URL("https://dashboard.cellprotocol.science/")
   },
 };
+
+const geist = localFont({
+  src: "./fonts/geist.ttf",
+  variable: "--geist",
+});
 
 const chakra_petch = Chakra_Petch({
   weight: ["400", "700"],
@@ -78,10 +81,10 @@ export default function RootLayout({
         />
         <link rel="icon" href="/favicon.ico" />
       </Head>
-      <body className={`${chakra_petch.variable} ${inter.variable}`}>
-        <AppWalletProvider>
-          <Suspense>{children}</Suspense>
-        </AppWalletProvider>
+      <body
+        className={`${chakra_petch.variable} ${inter.variable} ${geist.variable} font-geist`}
+      >
+        {children}
       </body>
     </html>
   );

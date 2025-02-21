@@ -54,7 +54,7 @@ const Decentralize = () => {
                         width={32}
                         height={32}
                       />
-                      <p className="mt-4 text-[#AEAEAE] text-base font-normal font-inter">
+                      <p className="mt-4 text-[#AEAEAE] text-base font-normal ">
                         {item}
                       </p>
                     </div>

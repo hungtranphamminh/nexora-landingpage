@@ -1,14 +1,18 @@
 "use client";
 import React, { useState } from "react";
-import BtnGradient from "../button/btn-gradient";
-import BtnNormal from "../button/btn-normal";
 import explore from "@/images/explore.svg";
-import exploreMb from "@/images/explore-mobile.svg";
 import explore1 from "@/images/explore1.png";
 import explore2 from "@/images/explore2.png";
 import explore3 from "@/images/explore3.png";
 import Image from "next/image";
 import Link from "next/link";
+import BtnBlue from "../button/btn-blue";
+import exploreBg from "@/images/screens/mainweb.png";
+import LogicBlocks from "./logic-block";
+import marker from "@/images/screens/marker.svg";
+import Welcome from "./welcom";
+import Templates from "./templates";
+
 const Explore = () => {
   const [hoveredCard, setHoveredCard] = useState<number | null>(null);
 
@@ -23,68 +27,85 @@ const Explore = () => {
       image: explore1,
       shadow: "0px 0px 48px 0px rgba(255, 48, 110, 0.20)",
       border: "border-[rgba(255,48,110,0.10)]",
+      decorator: <LogicBlocks />,
+      background:
+        "bg-[linear-gradient(134deg,#4DD8FF_6.63%,#0684F9_40.95%,#044E93_91.99%)]",
+
       title: (
-        <p className="font-inter text-base font-semibold mt-8 mb-2">
-          <span className="text-[#FF306E]">300+ logic blocks </span>
-          <span className="text-[#0E121B]">for your dApps</span>
+        <p
+          className=" text-base font-semibold mt-8 mb-2
+        text-[18px] leading-normal tracking-[-0.36px] text-white
+        "
+        >
+          <span className="">Power your dApps with 300+ logic blocks</span>
         </p>
       ),
       description:
-        "Power your dApps with 300+ logic blocks, speeding up development without complex coding.",
+        "300+ logic blocks designed to transform your dApps, simplifying every step of development.",
     },
     {
       image: explore2,
       shadow: "0px 0px 48px 0px rgba(255, 134, 48, 0.20)",
       border: "border-[rgba(241,215,137,0.24)]",
+      decorator: <Welcome />,
+      background:
+        "bg-[linear-gradient(134deg,#3D4449_6.63%,#1B1B1B_40.95%,#09090B_91.99%)]",
       title: (
-        <p className="font-inter text-base font-semibold mt-8 mb-2">
-          <span className="text-[#0E121B]">Build faster with</span>
-          <span className="text-[#FF8447]"> AI assistant </span>
+        <p
+          className=" text-base font-semibold mt-8 mb-2
+        text-[18px] leading-normal tracking-[-0.36px] text-white"
+        >
+          <span className="">Create faster using our AI assistant</span>
         </p>
       ),
       description:
-        "Let the AI build your project, turning your ideas into reality at lightning speed with zero effort required.",
+        "Nexora AI helps build your project, transforming ideas into reality in no time with zero effort.",
     },
     {
       image: explore3,
       shadow: "0px 0px 48px 0px rgba(59, 48, 255, 0.16)",
       border: "border-[rgba(168,147,253,0.12)]",
+      decorator: <Templates />,
+      background:
+        "bg-[linear-gradient(134deg,#D4D4D8_6.63%,#A1A1AA_40.95%,#6C7884_91.99%)]",
       title: (
-        <p className="font-inter text-base font-semibold mt-8 mb-2">
-          <span className="text-[#0E121B]">Tap into community-built</span>
-          <span className="text-[#7D52F4]"> templates</span>
+        <p
+          className=" text-base font-semibold mt-8 mb-2
+        text-[18px] leading-normal tracking-[-0.36px] text-white"
+        >
+          <span className="">Access community-built templates</span>
         </p>
       ),
       description:
-        "Unlock endless possibilities by using Nexora ready-made templates, speeding up your development.",
+        "Boost your development speed with Nexora AI’s templates, opening up infinite possibilities.",
     },
   ];
   return (
-    <main className="my-[100px]">
-      <section className="w-full lg:max-w-[1200px] 2xl:max-w-[1340px] h-full mx-auto relative py-6 lg:h-[1072px]">
+    <section className="my-[100px]">
+      <div className="w-full lg:max-w-[1200px] 2xl:max-w-[1340px] h-full mx-auto relative py-6 lg:h-[1072px]">
         <div className="w-full lg:h-[702px] bg-explore rounded-[32px] pt-12 px-4 lg:px-0">
           <h2 className="text-[#0E121B] text-[32px] lg:text-[40px] font-semibold text-start lg:text-center">
-            No-Code, AI-Powered dApp Builder
+            AI-Driven, No-Code dApp Creation Platform
           </h2>
-          <p className="text-base text-[#666] font-inter w-full lg:w-[658px] mx-auto text-start lg:text-center my-4">
-            Create dApps with ease using a no-code node editor and Nexora chat -
-            shape your app logic for bots, trades, and token deployment in
-            minute without writing a single line of code.
+          <p className="text-base text-[#666]  w-full lg:w-[658px] mx-auto text-start lg:text-center my-4">
+            Create dApps in no time using a no-code node editor and Nexora AI
+            chat – define app logic for bots, trades, and token deployment with
+            zero coding.
           </p>
           <div className="flex items-center justify-start lg:justify-center gap-3 mb-12">
-            <BtnGradient title="Start Building" className="w-[123px]" />
+            <BtnBlue title="Start Building" className="w-[123px]" />
             <Link
               href={"https://dapp.xetra.io/?type=store&tag=All"}
               target="_blank"
               className={`w-[169px] bg-get-started group border border-[#09090B/80%] rounded-lg h-[36px] shadow-[0px_1px_2px_0px_rgba(9,9,11,0.12), 0px_0px_0px_1p_rgba(9, 9, 11, 0.08)]`}
             >
-              <span className="w-full h-full group-hover:bg-black group-hover:text-white transition-all ease-linear duration-100  bg-white font-medium text-sm rounded-lg font-inter flex items-center justify-center">
+              <span className="w-full h-full group-hover:bg-black group-hover:text-white transition-all ease-linear duration-300  bg-white font-medium text-sm rounded-lg  flex items-center justify-center">
                 Explore Marketplace
               </span>
             </Link>
           </div>
           <Image
-            src={explore}
+            src={exploreBg}
             alt="explore"
             priority
             className="w-full hidden md:block"
@@ -103,28 +124,34 @@ const Explore = () => {
               style={{
                 boxShadow: card.shadow,
               }}
-              className={`h-full border ${
-                card.border
-              } bg-[#fff] cursor-pointer rounded-[32px] p-8 transition-all ease-linear duration-150 ${getTransformClass(
-                index
-              )}`}
+              className={`h-full relative
+                ${card.border} 
+                ${card.background}
+                bg-[#fff] cursor-pointer rounded-[32px] p-8 transition-all ease-linear duration-150 
+              ${getTransformClass(index)}
+              shadow-[0px_17px_30px_6px_rgba(142,201,255,0.57)]
+              flex flex-col justify-between
+              `}
               onMouseEnter={() => setHoveredCard(index)}
               onMouseLeave={() => setHoveredCard(null)}
             >
-              <Image
-                src={card.image}
-                alt="explore"
-                className={index > 0 ? "w-[350px]" : ""}
-              />
-              {card.title}
-              <p className="text-sm font-inter text-[#666]">
-                {card.description}
-              </p>
+              <Image src={marker} alt="" className="absolute top-0 right-0" />
+              <div className=" relative w-full z-10 h-full flex flex-col justify-between">
+                <div className="w-full grow flex items-center">
+                  {card.decorator}
+                </div>
+                <div>
+                  <div>{card.title}</div>
+                  <p className="text-sm  text-[#F5F5F7] leading-[140%] tracking-[-0.21px]">
+                    {card.description}
+                  </p>
+                </div>
+              </div>
             </div>
           ))}
         </section>
-      </section>
-    </main>
+      </div>
+    </section>
   );
 };
 

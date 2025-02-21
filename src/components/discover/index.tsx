@@ -15,14 +15,14 @@ const Discover = () => {
           <h2 className="text-[36px] tracking-[-0.9px] text-[#0E121B] font-semibold font-chakra_petch text-center mt-4">
             Discover the Potential of Nexora AI
           </h2>
-          <p className="text-sm lg:text-base font-medium text-[#666] font-inter text-center mt-1 tracking-[-0.32px]">
+          <p className="text-sm lg:text-base font-medium text-[#666]  text-center mt-1 tracking-[-0.32px]">
             Launch Smarter, Earn More - Time-Saving AI Solutions
           </p>
 
-          <section className="flex flex-col lg:flex-row items-center gap-4 justify-center mt-10 font-inter px-4 flex-wrap">
+          <section className="flex flex-col lg:flex-row items-center gap-4 justify-center mt-10  px-4 flex-wrap">
             {/* 1st card */}
             <div className="bg-discover-card h-[314px] bg-[#000000] px-6 py-4 lg:w-[calc(58%-6px)] w-full rounded-[24px]">
-              <p className="w-full pt-8 px-8 flex flex-col items-start gap-4">
+              <div className="w-full pt-8 px-8 flex flex-col items-start gap-4">
                 <BtnFeature
                   icon={starsIcon}
                   title="EVM Compatible"
@@ -33,7 +33,7 @@ const Discover = () => {
                   Simplify your AI dApp journey with full support for all
                   EVM-compatible blockchains.
                 </span>
-              </p>
+              </div>
             </div>
             {/* 2nd card */}
             <figure className="relative lg:w-[calc(40%-6px)] w-full h-[314px]">
@@ -45,10 +45,10 @@ const Discover = () => {
                     title="Rapid AI dApps Builder"
                     className=""
                   />
-                  <p className="block text-[#D8D8D8] text-[18px] leading-normal font-normal tracking-[-0.18px]">
+                  <div className="block text-[#D8D8D8] text-[18px] leading-normal font-normal tracking-[-0.18px]">
                     Shape your ideas into reality with Nexora AI templates -
                     fast, easy, and ready to launch.
-                  </p>
+                  </div>
                 </div>
               </div>
             </figure>
@@ -56,7 +56,7 @@ const Discover = () => {
             {/* 3rd card */}
             <figure className="relative lg:w-[calc(40%-6px)] w-full h-[314px]">
               <Image src={discover2} alt="discover" fill />
-              <p className="w-full pt-8 px-8 flex flex-col items-start gap-4 relative z-10">
+              <div className="w-full pt-8 px-8 flex flex-col items-start gap-4 relative z-10">
                 <BtnFeature
                   icon={starsIcon}
                   title="AI Belongs to Everyone"
@@ -67,7 +67,7 @@ const Discover = () => {
                   Give communities the power to influence AI apps with utility
                   tokens, completely tradable on Nexora Exchange.
                 </span>
-              </p>
+              </div>
             </figure>
             {/* 4th card */}
             <div className="bg-discover-card bg-[#000000] px-6 py-4 lg:w-[calc(58%-6px)] w-full h-[314px] flex items-center rounded-[24px]">
@@ -78,10 +78,10 @@ const Discover = () => {
                     title="Proof of Impact"
                     className=""
                   />
-                  <p className="block text-[#D8D8D8] text-[18px] leading-normal font-normal tracking-[-0.18px]">
+                  <div className="block text-[#D8D8D8] text-[18px] leading-normal font-normal tracking-[-0.18px]">
                     Boost growth through AI dApps that ensure transparent and
                     fair rewards for contributions.
-                  </p>
+                  </div>
                 </div>
               </div>
             </div>

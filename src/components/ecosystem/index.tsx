@@ -28,7 +28,7 @@ const Ecosystem = () => {
               </div>
             </div>
 
-            <div className="relative p-8 lg:p-12 font-inter text-white">
+            <div className="relative p-8 lg:p-12  text-white">
               <h5 className="text-2xl font-semibold">Nexora AI Assistant</h5>
               <p className="text-[#fff] text-base font-normal mt-3 mb-6">
                 Craft your AI dApps with a personalized AI assistant, driven by
@@ -49,7 +49,7 @@ const Ecosystem = () => {
                 <Image src={ecosystem2} alt="" fill className="" />
               </div>
             </div>
-            <div className="relative p-8 lg:p-12 font-inter text-white">
+            <div className="relative p-8 lg:p-12  text-white">
               <h5 className="text-2xl font-semibold">Nexora AI App</h5>
               <p className="text-[#fff] text-base font-normal mt-3 mb-6">
                 Develop, monitor, manage, and optimize your AI dApps all in one

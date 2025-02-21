@@ -28,7 +28,8 @@ const config: Config = {
 			},
 			fontFamily: {
 				chakra_petch: ['var(--chakra_petch)'],
-				inter: ['var(--inter)']
+				inter: ['var(--inter)'],
+				geist: ['var(--geist)'],
 			},
 			borderRadius: {
 				lg: 'var(--radius)',

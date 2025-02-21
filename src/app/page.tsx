@@ -13,16 +13,15 @@ import Footer from "@/components/footer";
 import Banner from "@/components/banner";
 
 export default function Home() {
-
   return (
     <main>
       <InformationSocial />
       <Header />
       <Banner />
       <Discover />
-      <KeyFeature />
-      <Ecosystem />
       <Decentralize />
+      <Ecosystem />
+      <KeyFeature />
       <Explore />
       <Unleashing />
       <EarnReward />
