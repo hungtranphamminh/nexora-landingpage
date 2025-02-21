@@ -1,26 +1,22 @@
+import Image from "next/image";
+import Link from "next/link";
 import React from "react";
 import boxIcon from "@/images/banner/box.svg";
 import arrowRight from "@/images/banner/arrow-right.svg";
-import image from "@/images/image 33.svg";
-import image1 from "@/images/image (1).svg";
-import image2 from "@/images/image.svg";
-import image3 from "@/images/image (2).svg";
-import image4 from "@/images/image (3).svg";
-import Link from "next/link";
-import Image from "next/image";
+import bg from "@/images/banner/bg.png";
 
 const Banner = () => {
-  const images = [image, image1, image2, image3, image4];
-
   return (
-    <main className="relative py-8">
+    <section className="relative">
       {/* bg banner */}
       <div className="w-full relative z-[5] top-0 left-0 lg:px-10 px-4">
-        <div className="w-full lg:h-[680px] h-[528px]"></div>
+        <div className="w-full lg:h-[680px] h-[528px]">
+          <Image src={bg} alt="bg" layout="fill" objectFit="cover" />
+        </div>
       </div>
 
       {/* banner content */}
-      <section className="w-full flex flex-col items-center lg:max-w-[1200px] 2xl:max-w-[1340px] mx-auto absolute top-[124px] left-1/2 -translate-x-1/2 z-10">
+      <div className="w-full flex flex-col items-center lg:max-w-[1200px] 2xl:max-w-[1340px] mx-auto absolute top-[124px] left-1/2 -translate-x-1/2 z-10">
         <div>
           <Image src={boxIcon} alt="box" />
         </div>
@@ -48,8 +44,8 @@ const Banner = () => {
             </button>
           </Link>
         </div>
-      </section>
-    </main>
+      </div>
+    </section>
   );
 };
 
