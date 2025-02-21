@@ -1,30 +1,38 @@
 import React from "react";
 import elementPlus from "@/icon/element-plus.svg";
 import BtnCustom from "../button/btn-custom";
-import ecosystem1 from "@/images/ecosystem1.png";
-import ecosystem2 from "@/images/ecosystem2.png";
+import ecosystem1 from "@/images/ecosystem/1.png";
+import ecosystem2 from "@/images/ecosystem/2.png";
+
 import Image from "next/image";
 import Link from "next/link";
 const Ecosystem = () => {
   return (
-    <main id="products">
-      <section className="w-full lg:max-w-[1200px] 2xl:max-w-[1340px] h-full mx-auto relative py-10 lg:py-[60px]">
+    <section id="products">
+      <div className="w-full lg:max-w-[1200px] 2xl:max-w-[1340px] h-full mx-auto relative py-10 lg:py-[60px]">
         <BtnCustom
           icon={elementPlus}
           title="Ecosystem Products"
           className="w-[194px] mx-auto h-[36px]"
         />
+
         <h2 className="text-[32px] lg:text-[40px] text-[#0E121B] font-semibold font-chakra_petch text-center my-4">
-          Design for seamless mass adoption
+          Engineered for Rapid Global Integration
         </h2>
+
         <section className="flex flex-col lg:flex-row items-center justify-center gap-6 mt-12 px-4 lg:px-0">
           <div className="w-full lg:w-[548px] h-[380px] lg:h-[484px] relative">
-            <Image src={ecosystem1} alt="" fill />
+            <div className="w-full h-full absolute top-0 left-0 overflow-hidden rounded-3xl">
+              <div className="w-full h-full relative rounded-lg hover:scale-105 transition-all duration-300 ease-in-out">
+                <Image src={ecosystem1} alt="" fill className="" />
+              </div>
+            </div>
+
             <div className="relative p-8 lg:p-12 font-inter text-white">
-              <h5 className="text-2xl font-semibold">Nexora assistant</h5>
-              <p className="text-[#D8D8D8] text-base font-normal mt-3 mb-6">
-                Develop your dApps with a personal AI assistant, the power of
-                Xetra Engine.
+              <h5 className="text-2xl font-semibold">Nexora AI Assistant</h5>
+              <p className="text-[#fff] text-base font-normal mt-3 mb-6">
+                Craft your AI dApps with a personalized AI assistant, driven by
+                OpenAI and Nexora Engine.
               </p>
               <Link
                 href={"https://dapp.xetra.io/?type=create"}
@@ -36,12 +44,16 @@ const Ecosystem = () => {
             </div>
           </div>
           <div className="w-full lg:w-[548px] h-[380px] lg:h-[484px] relative">
-            <Image src={ecosystem2} alt="" fill />
+            <div className="w-full h-full absolute top-0 left-0 overflow-hidden rounded-3xl">
+              <div className="w-full h-full relative rounded-lg hover:scale-105 transition-all duration-300 ease-in-out">
+                <Image src={ecosystem2} alt="" fill className="" />
+              </div>
+            </div>
             <div className="relative p-8 lg:p-12 font-inter text-white">
-              <h5 className="text-2xl font-semibold">Xetra App</h5>
-              <p className="text-[#D8D8D8] text-base font-normal mt-3 mb-6">
-                Build track, and manage and perfect your AI dApps in one unified
-                space.
+              <h5 className="text-2xl font-semibold">Nexora AI App</h5>
+              <p className="text-[#fff] text-base font-normal mt-3 mb-6">
+                Develop, monitor, manage, and optimize your AI dApps all in one
+                place.
               </p>
               <Link
                 href={"https://dapp.xetra.io/?type=my-apps"}
@@ -53,8 +65,8 @@ const Ecosystem = () => {
             </div>
           </div>
         </section>
-      </section>
-    </main>
+      </div>
+    </section>
   );
 };
 
