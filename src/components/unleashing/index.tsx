@@ -41,7 +41,7 @@ const Unleashing = () => {
           Nexora AI: Pioneering the Next Era of AI dApps
         </h2>
         <p className="w-full lg:w-[611px] mx-auto text-center text-sm  text-[#666] px-4 lg:px-0">
-          Unlocking a new era of AI dApp creation with Nexora AI's no-code
+          Unlocking a new era of AI dApp creation with Nexora AI&apos;s no-code
           solutions, blockchain security, and community-driven innovation.
         </p>
 
