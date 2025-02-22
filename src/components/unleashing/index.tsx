@@ -1,7 +1,6 @@
 import React from "react";
 import message from "@/icon/message-question.svg";
 import BtnCustom from "../button/btn-custom";
-import svg from "@/images/SVG.png";
 import Image from "next/image";
 import { motion } from "motion/react";
 import firstIcon from "@/images/why/1.svg";
@@ -30,14 +29,14 @@ const Unleashing = () => {
     },
   ];
   return (
-    <section id="why-xetra">
-      <div className="w-full lg:max-w-[1200px] 2xl:max-w-[1340px] h-full mx-auto relative py-10 lg:py-[60px]">
+    <section id="why-nexora">
+      <div className="w-full max-w-[1440px] xl:px-[120px] lg:px-[60px] px-4 h-full mx-auto relative py-10 lg:py-[60px]">
         <BtnCustom
           icon={message}
           title="Why Nexora AI"
           className="w-[143px] mx-auto h-[36px]"
         />
-        <h2 className="text-[32px] lg:text-[40px] text-[#0E121B] font-semibold font-chakra_petch text-center my-4">
+        <h2 className="sm:text-[32px] text-2xl lg:text-[40px] text-[#0E121B] font-semibold text-center my-4">
           Nexora AI: Pioneering the Next Era of AI dApps
         </h2>
         <p className="w-full lg:w-[611px] mx-auto text-center text-sm  text-[#666] px-4 lg:px-0">
@@ -46,12 +45,12 @@ const Unleashing = () => {
         </p>
 
         <div
-          className="flex flex-col gap-6 lg:flex-row items-center justify-between mt-12 px-4 lg:px-0 max-w-[1200px]
+          className="flex flex-col-reverse gap-6 lg:flex-row items-center justify-between mt-12 px-4 lg:px-0 w-full
         bg-[url('/images/why/net.png')] bg-cover 
       bg-gray-400 bg-opacity-5 rounded-[32px] border border-[#EAEAEA]
         "
         >
-          <div className="shrink-0 lg:pl-20">
+          <div className="shrink-0 lg:pl-20 pb-10">
             <div className="w-full max-w-[367px]">
               <h3 className="text-[#1B1B1B] font-semibold text-xl tracking-[-0.4px] leading-normal">
                 What will you create with Nexora AI?

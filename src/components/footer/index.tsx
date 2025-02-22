@@ -23,7 +23,7 @@ const Footer = () => {
       href: "#resources",
       label: "Resources",
     },
-    { href: "#why-xetra", label: "Why Nexora" },
+    { href: "#why-nexora", label: "Why Nexora" },
   ];
 
   const productLinks: FooterLink[] = [

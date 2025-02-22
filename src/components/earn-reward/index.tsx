@@ -1,15 +1,14 @@
 /* eslint-disable react/no-unescaped-entities */
 import React from "react";
-import hero from "@/images/hero.png";
-import Image from "next/image";
-import BtnGradient from "../button/btn-gradient";
-import BtnNormal from "../button/btn-normal";
 import Link from "next/link";
 import BtnBlue from "../button/btn-blue";
 const EarnReward = () => {
   return (
-    <main className="px-4 lg:px-0">
-      <section className="w-full lg:max-w-[1200px] 2xl:max-w-[1340px] h-full mx-auto relative py-10 lg:py-[40px]">
+    <section className="px-4 lg:px-0">
+      <div
+        className="w-full lg:px-[60px] xl:px-[120px] max-w-[1440px] h-full mx-auto relative pt-10 pb-20
+       lg:py-[40px]"
+      >
         <div
           className="
         bg-[linear-gradient(180deg,#30B7FF_0%,#65DCFF_40%,#3DDBFF_100%)]
@@ -43,8 +42,8 @@ const EarnReward = () => {
             </div>
           </figure>
         </div>
-      </section>
-    </main>
+      </div>
+    </section>
   );
 };
 

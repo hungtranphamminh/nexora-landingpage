@@ -47,7 +47,7 @@ const KeyFeature = () => {
 
   return (
     <section id="features">
-      <div className="w-full lg:max-w-[1200px] 2xl:max-w-[1340px] h-full mx-auto relative py-[60px]">
+      <div className="w-full lg:max-w-[1200px] 2xl:max-w-[1340px] h-full mx-auto relative lg:py-[60px] py-[40px]">
         {/* text content */}
         <div className="flex flex-col lg:items-center px-4 lg:px-0 w-full">
           <div className="w-full lg:max-w-[671px] flex flex-col items-center">
@@ -56,8 +56,8 @@ const KeyFeature = () => {
               title="Key Features"
               className="w-[146px] h-[36px]"
             />
-            <p className="text-[32px] lg:text-[36px] leading-[32px] lg:leading-[46px] text-[#0E121B] font-semibold tracking-[-0.9px] mt-4">
-              The Perfect Platform for Your AI dApps
+            <p className="text-[32px] lg:text-[36px] leading-[32px] lg:leading-[46px] text-[#0E121B] text-center font-semibold tracking-[-0.9px] mt-4">
+              The Perfect Home for Your AI dApps
             </p>
           </div>
           <div className="w-full lg:w-[600px] my-4 lg:my-0">
@@ -69,7 +69,7 @@ const KeyFeature = () => {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-[60px] px-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:mt-[60px] mt-[40px] px-4">
           {product.map((product, index) => {
             return (
               <div
@@ -87,7 +87,7 @@ const KeyFeature = () => {
                 <div className="px-8 pb-8 mt-6">
                   {/* title */}
                   <div className="w-full flex items-center justify-between">
-                    <p className="text-[#0E121B] text-[20px] leading-none font-semibold  tracking-[-0.4px]">
+                    <p className="text-[#0E121B] lg:text-[20px] text-base leading-none font-semibold  tracking-[-0.4px]">
                       {product.title}
                     </p>
                     <div

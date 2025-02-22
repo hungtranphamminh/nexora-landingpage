@@ -11,22 +11,36 @@ const Banner = () => {
       {/* bg banner */}
       <div className="w-full relative z-[5] top-0 left-0 lg:px-10 px-4">
         <div className="w-full lg:h-[680px] h-[528px]">
-          <Image src={bg} alt="bg" layout="fill" objectFit="cover" />
+          <Image
+            src={bg}
+            alt="bg"
+            fill
+            style={{
+              objectFit: "cover",
+            }}
+          />
         </div>
       </div>
 
       {/* banner content */}
-      <div className="w-full flex flex-col items-center lg:max-w-[1200px] 2xl:max-w-[1340px] mx-auto absolute top-[124px] left-1/2 -translate-x-1/2 z-10">
+      <div
+        className="w-full flex flex-col items-center lg:max-w-[1200px] 2xl:max-w-[1340px] mx-auto absolute 
+      lg:top-[124px] top-[84px] 
+      left-1/2 -translate-x-1/2 z-10"
+      >
         <div>
           <Image src={boxIcon} alt="box" />
         </div>
         <div className="px-4 mt-10">
-          <h2 className="text-[#0E121B] text-[40px] lg:text-[64px] font-normal leading-[90%] text-banner font-chakra_petch">
-            No Code. <br className=" block md:hidden" />
-            No Restrictions. <br />{" "}
+          <h2 className="text-[#0E121B] text-[24px] lg:text-[64px] font-normal lg:leading-[90%] leading-none text-banner">
+            No Code. No Restrictions. <br />{" "}
             <span className="mt-2">Limitless Imagination.</span>
           </h2>
-          <p className="w-full lg:w-[535px] mx-auto text-center text-base  text-[#666] mt-4 mb-10 tracking-[-0.32px]">
+          <p
+            className="w-full lg:w-[535px] text-center lg:text-base  text-[#666] mt-4 mb-10 tracking-[-0.32px]
+            text-sm
+          "
+          >
             Nexora AI: Where your AI visions meet reality - zero code, zero
             boundaries, just infinite possibilities on a censorship-resistant
             blockchain.

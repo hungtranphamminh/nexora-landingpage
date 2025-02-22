@@ -13,14 +13,16 @@ const Ecosystem = () => {
         <BtnCustom
           icon={elementPlus}
           title="Ecosystem Products"
-          className="w-[194px] mx-auto h-[36px]"
+          className="w-[194px] mx-auto h-[36px] 
+          shadow-[0px_1px_4px_0px_rgba(128,152,168,0.12)] relative z-10
+          "
         />
 
-        <h2 className="text-[32px] lg:text-[40px] text-[#0E121B] font-semibold font-chakra_petch text-center my-4">
-          Engineered for Rapid Global Integration
+        <h2 className="text-[32px] lg:text-[40px] text-[#0E121B] font-semibold leading-normal text-center mt-4">
+          Design for Seamless Mass Adoption
         </h2>
 
-        <section className="flex flex-col lg:flex-row items-center justify-center gap-6 mt-12 px-4 lg:px-0">
+        <div className="flex flex-col lg:flex-row items-center justify-center gap-6 mt-12 px-4 lg:px-0">
           <div className="w-full lg:w-[548px] h-[380px] lg:h-[484px] relative">
             <div className="w-full h-full absolute top-0 left-0 overflow-hidden rounded-3xl">
               <div className="w-full h-full relative rounded-lg hover:scale-105 transition-all duration-300 ease-in-out">
@@ -28,12 +30,16 @@ const Ecosystem = () => {
               </div>
             </div>
 
-            <div className="relative p-8 lg:p-12  text-white">
-              <h5 className="text-2xl font-semibold">Nexora AI Assistant</h5>
-              <p className="text-[#fff] text-base font-normal mt-3 mb-6">
+            <div className="relative p-4 lg:p-12  text-white">
+              <h5 className="text-2xl font-semibold tracking-[-0.48]">
+                Nexora AI Assistant
+              </h5>
+
+              <p className="text-[#fff] text-base font-normal mt-3 mb-6 tracking-[-0.32px]">
                 Craft your AI dApps with a personalized AI assistant, driven by
                 OpenAI and Nexora Engine.
               </p>
+
               <Link
                 href={"https://dapp.xetra.io/?type=create"}
                 target="_blank"
@@ -64,7 +70,7 @@ const Ecosystem = () => {
               </Link>
             </div>
           </div>
-        </section>
+        </div>
       </div>
     </section>
   );

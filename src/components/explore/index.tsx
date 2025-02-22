@@ -81,15 +81,15 @@ const Explore = () => {
     },
   ];
   return (
-    <section className="my-[100px]">
-      <div className="w-full lg:max-w-[1200px] 2xl:max-w-[1340px] h-full mx-auto relative py-6 lg:h-[1072px]">
-        <div className="w-full lg:h-[702px] bg-explore rounded-[32px] pt-12 px-4 lg:px-0">
-          <h2 className="text-[#0E121B] text-[32px] lg:text-[40px] font-semibold text-start lg:text-center">
+    <section className="lg:my-[60px]">
+      <div className="w-full max-w-[1440px] xl:px-[120px] lg:px-[60px] px-0 h-full mx-auto relative py-6">
+        <div className="w-full lg:h-[702px] bg-explore rounded-[32px] pt-12 px-4 lg:px-0 relative">
+          <h2 className="text-[#0E121B] text-2xl lg:text-[40px] font-semibold text-center">
             AI-Driven, No-Code dApp Creation Platform
           </h2>
-          <p className="text-base text-[#666]  w-full lg:w-[658px] mx-auto text-start lg:text-center my-4">
+          <p className="lg:text-base text-sm text-[#666]  w-full lg:w-[658px] mx-auto text-center my-4 tracking-[-0.21px]">
             Create dApps in no time using a no-code node editor and Nexora AI
-            chat – define app logic for bots, trades, and token deployment with
+            chat - define app logic for bots, trades, and token deployment with
             zero coding.
           </p>
           <div className="flex items-center justify-start lg:justify-center gap-3 mb-12">
@@ -104,20 +104,16 @@ const Explore = () => {
               </span>
             </Link>
           </div>
-          <Image
-            src={exploreBg}
-            alt="explore"
-            priority
-            className="w-full hidden md:block"
-          />
-          <Image
+          <Image src={exploreBg} alt="explore" priority className="w-full" />
+          {/* <Image
             src={explore}
             alt="explore"
             priority
             className="w-full block md:hidden"
-          />
+          /> */}
         </div>
-        <section className="mt-20 lg:mt-0 px-4 lg:px-0 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:absolute lg:bottom-0">
+
+        <div className="lg:mt-0 mt-[-20px] px-4 lg:px-0 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 relative">
           {cards.map((card, index) => (
             <div
               key={index}
@@ -127,7 +123,7 @@ const Explore = () => {
               className={`h-full relative
                 ${card.border} 
                 ${card.background}
-                bg-[#fff] cursor-pointer rounded-[32px] p-8 transition-all ease-linear duration-150 
+                bg-[#fff] cursor-pointer rounded-[32px] lg:p-8 p-6 transition-all ease-linear duration-150 
               ${getTransformClass(index)}
               shadow-[0px_17px_30px_6px_rgba(142,201,255,0.57)]
               flex flex-col justify-between
@@ -141,7 +137,7 @@ const Explore = () => {
                   {card.decorator}
                 </div>
                 <div>
-                  <div>{card.title}</div>
+                  <div className="text-lg tracking-[-0.36px]">{card.title}</div>
                   <p className="text-sm  text-[#F5F5F7] leading-[140%] tracking-[-0.21px]">
                     {card.description}
                   </p>
@@ -149,7 +145,7 @@ const Explore = () => {
               </div>
             </div>
           ))}
-        </section>
+        </div>
       </div>
     </section>
   );

@@ -4,7 +4,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
-import BtnGradient from "../button/btn-gradient";
 import icHamburger from "@/icon/hambuger.svg";
 import SubMenu from "./sub-menu";
 import BtnBlue from "../button/btn-blue";
@@ -27,7 +26,7 @@ const Header = () => {
       title: "Resources",
     },
     {
-      id: "why-xetra",
+      id: "why-nexora",
       title: "Why Nexora AI",
     },
   ];
@@ -35,6 +34,7 @@ const Header = () => {
   const [active, setActive] = useState(menuItems[0]);
   const [isOpen, setIsOpen] = useState(false);
   const router = useRouter();
+
   const handleActiveTab = (item: { id: string; title: string }) => {
     setActive(item);
   };
@@ -54,18 +54,15 @@ const Header = () => {
 
   return (
     <>
-      <main className="h-[76px] lg:py-5 relative z-10">
-        <section className="w-full lg:max-w-[1200px] 2xl:max-w-[1340px] mx-auto flex items-center justify-between p-4 lg:p-0">
+      <section className="h-[76px] lg:py-5 relative z-10">
+        <div className="w-full lg:max-w-[1200px] 2xl:max-w-[1340px] mx-auto flex items-center justify-between p-4 lg:p-0">
           <div className="flex items-center gap-3">
-            <Image
-              onClick={open}
-              src={icHamburger}
-              alt=""
-              className="block lg:hidden"
-            />
+            <button className="" onClick={open}>
+              <Image src={icHamburger} alt="" className="block lg:hidden" />
+            </button>
             <Image src={logo} alt="logo" priority />
           </div>
-          <section className="px-3 py-1 hidden lg:flex items-center gap-3 rounded-lg">
+          <div className="px-3 py-1 hidden lg:flex items-center gap-3 rounded-lg">
             {menuItems.map((item, index) => {
               return (
                 <div
@@ -88,16 +85,19 @@ const Header = () => {
                 </div>
               );
             })}
-          </section>
+          </div>
           <BtnBlue title="Launch App" className="w-[111px] h-[40px]" />
-        </section>
-      </main>
-      <div
+        </div>
+      </section>
+
+      <button
         onClick={close}
         className={`${
           isOpen ? "w-full h-full" : "w-0"
-        } overlay fixed top-0 left-0  bg-[rgba(0,0,0,0.8)] z-30`}
-      ></div>
+        } overlay fixed top-0 left-0  bg-[rgba(0,0,0,0.8)] z-30
+        transition-all duration-300 ease-in-out cursor-pointer
+        `}
+      ></button>
       <SubMenu isOpen={isOpen} close={close} />
     </>
   );
