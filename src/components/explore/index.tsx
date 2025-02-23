@@ -92,8 +92,8 @@ const Explore = () => {
             </h2>
             <p className="lg:text-base text-sm text-[#666]  w-full lg:w-[658px] mx-auto text-center my-4 tracking-[-0.21px]">
               Create dApps in no time using a no-code node editor and Nexora AI
-              chat - define app logic for bots, trades, and token deployment with
-              zero coding.
+              chat - define app logic for bots, trades, and token deployment
+              with zero coding.
             </p>
             <div className="flex items-center justify-start lg:justify-center gap-3 mb-12">
               <BtnBlue title="Start Building" className="w-[123px]" />
@@ -107,9 +107,9 @@ const Explore = () => {
                 </span>
               </Link>
             </div>
-            <Image src={exploreBg} alt="explore" priority className="w-full" />
+            <Image src={exploreBg} alt="explore" priority className="w-full " />
           </div>
-          
+
           {/* <Image
             src={explore}
             alt="explore"
@@ -123,7 +123,7 @@ const Explore = () => {
             <div
               key={index}
               style={{
-                boxShadow: card.shadow,
+                boxShadow: " 0px 17px 30px 6px rgba(212, 212, 216, 0.64)",
               }}
               className={`h-full relative
                 ${card.border} 
