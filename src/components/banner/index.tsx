@@ -37,7 +37,7 @@ const Banner = () => {
             <span className="mt-2">Limitless Imagination.</span>
           </h2>
           <p
-            className="w-full lg:w-[535px] text-center lg:text-base  text-[#666] mt-4 mb-10 tracking-[-0.32px]
+            className="w-full mx-auto lg:w-[535px] text-center lg:text-base  text-[#666] mt-4 mb-10 tracking-[-0.32px]
             text-sm
           "
           >
@@ -46,7 +46,7 @@ const Banner = () => {
             blockchain.
           </p>
           <Link
-            href={"https://dapp.xetra.io"}
+            href={`${process.env.NEXT_PUBLIC_DAPP_HOST}`}
             target="_blank"
             className="w-fit mx-auto flex items-center justify-center
             rounded-[12px] border border-[#EBFDFF] p-2

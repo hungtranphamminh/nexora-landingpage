@@ -1,5 +1,5 @@
 import React from "react";
-import logoFooter from "@/icon/logo-footer.svg";
+import logo from "@/icon/logoFooter.svg";
 import Image from "next/image";
 import telegram from "@/icon/telegram.svg";
 import github from "@/icon/github.svg";
@@ -27,32 +27,32 @@ const Footer = () => {
   ];
 
   const productLinks: FooterLink[] = [
-    { href: "https://dapp.xetra.io", label: "AI Chat Bot" },
-    { href: "https://dapp.xetra.io/?type=create", label: "No-code IDE" },
-    { href: "https://dapp.xetra.io/?type=store&tag=All", label: "Marketplace" },
+    { href: `${process.env.NEXT_PUBLIC_DAPP_HOST}`, label: "AI Chat Bot" },
+    { href: `${process.env.NEXT_PUBLIC_DAPP_HOST}/?type=create`, label: "No-code IDE" },
+    { href: `${process.env.NEXT_PUBLIC_DAPP_HOST}/?type=store&tag=All`, label: "Marketplace" },
   ];
 
   const socialLinks = [
-    { href: "https://t.me/XetraAI", label: "Telegram", icon: telegram },
-    { href: "https://x.com/XetraAI", label: "X", icon: x },
-    { href: "https://dapp.xetra.io/", label: "Dapp", icon: dapp },
-    { href: "https://docs.xetra.io/", label: "Docs", icon: github },
+    { href: `${process.env.NEXT_PUBLIC_TELEGRAM}`, label: "Telegram", icon: telegram },
+    { href: `${process.env.NEXT_PUBLIC_X}`, label: "X", icon: x },
+    { href: `${process.env.NEXT_PUBLIC_DAPP_HOST}`, label: "Dapp", icon: dapp },
+    { href: `${process.env.NEXT_PUBLIC_DOCS}`, label: "Docs", icon: github },
   ];
   const infoLinks = [
     {
-      href: "https://etherscan.io/address/0x0f48E776a4D983C0dDDF4C0c946D66e3786F134f",
+      href: `${process.env.NEXT_PUBLIC_ETHERSCAN}`,
       label: "Etherscan",
     },
     {
-      href: "https://dexscreener.com/ethereum/0x465802f1d78a0af10f17d2acce5c9bef76aad885",
+      href: `${process.env.NEXT_PUBLIC_DEXSCREENER}`,
       label: "Dexscreener",
     },
     {
-      href: "https://www.dextools.io/app/en/ether/pair-explorer/0x465802f1d78a0af10f17d2acce5c9bef76aad885?t=1735232319306",
+      href: `${process.env.NEXT_PUBLIC_DEXTOOLS}`,
       label: "Dextools",
     },
     {
-      href: "https://app.uniswap.org/explore/tokens/ethereum/0x0f48e776a4d983c0dddf4c0c946d66e3786f134f",
+      href: `${process.env.NEXT_PUBLIC_BUY}`,
       label: "Buy",
     },
   ];
@@ -66,7 +66,7 @@ const Footer = () => {
       <section className="w-full lg:max-w-[1200px] 2xl:max-w-[1340px] h-full mx-auto relative py-6">
         <section className="flex flex-col gap-8 lg:flex-row px-4 lg:px-0 items-start justify-between">
           <div className="flex flex-col gap-3 px-4 lg:px-0 w-full lg:w-[320px]">
-            <Image src={logoFooter} alt="logo" />
+            <Image src={logo} alt="logo" />
           </div>
           <div className="w-full lg:w-fit px-4 lg:px-0">
             <div className="grid grid-cols-3 lg:grid-cols-4 gap-4 lg:gap-[120px] ">
@@ -80,7 +80,7 @@ const Footer = () => {
                     <li key={link.label}>
                       <Link
                         href={link.href}
-                        className={`hover:text-[#FF6600] transition-colors py-2 text-[#D8D8D8]`}
+                        className={`hover:text-[#0684F9] transition-colors py-2 text-[#D8D8D8]`}
                       >
                         {link.label}
                       </Link>
@@ -101,7 +101,7 @@ const Footer = () => {
                         href={link.href}
                         rel="noreferrer"
                         target="_blank"
-                        className="hover:text-[#FF6600] transition-colors py-2  text-[#D8D8D8]"
+                        className="hover:text-[#0684F9] transition-colors py-2  text-[#D8D8D8]"
                       >
                         {link.label}
                       </Link>
@@ -121,7 +121,7 @@ const Footer = () => {
                       <Link
                         href={link.href}
                         target="_blank"
-                        className="hover:text-[#FF6600] transition-colors py-2  text-[#D8D8D8]"
+                        className="hover:text-[#0684F9] transition-colors py-2  text-[#D8D8D8]"
                       >
                         {link.label}
                       </Link>
@@ -142,7 +142,7 @@ const Footer = () => {
                         href={link.href}
                         rel="noreferrer"
                         target="_blank"
-                        className="hover:text-[#FF6600] transition-colors py-2 text-[#D8D8D8] flex items-center gap-[10px]"
+                        className="hover:text-[#0684F9] transition-colors py-2 text-[#D8D8D8] flex items-center gap-[10px]"
                       >
                         <Image src={link.icon} alt="icon" />
                         {link.label}

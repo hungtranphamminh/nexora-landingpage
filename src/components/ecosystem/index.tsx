@@ -19,7 +19,7 @@ const Ecosystem = () => {
         />
 
         <h2 className="text-[32px] lg:text-[40px] text-[#0E121B] font-semibold leading-normal text-center mt-4">
-          Design for Seamless Mass Adoption
+          Engineered for Rapid Global Integration
         </h2>
 
         <div className="flex flex-col lg:flex-row items-center justify-center gap-6 mt-12 px-4 lg:px-0">
@@ -41,7 +41,7 @@ const Ecosystem = () => {
               </p>
 
               <Link
-                href={"https://dapp.xetra.io/?type=create"}
+                href={`${process.env.NEXT_PUBLIC_DAPP_HOST}/?type=create`}
                 target="_blank"
                 className="px-4 py-2 bg-white text-[#1B1B1B] capitalize font-semibold text-sm rounded-lg shadow-[0px_1px_2px_0px_rgba(9,9,11,0.12),0px_0px_0px_1px_rgba(9,9,11,0.08)]"
               >
@@ -62,7 +62,7 @@ const Ecosystem = () => {
                 place.
               </p>
               <Link
-                href={"https://dapp.xetra.io/?type=my-apps"}
+                href={`${process.env.NEXT_PUBLIC_DAPP_HOST}/?type=my-apps`}
                 target="_blank"
                 className="px-4 py-2 bg-white text-[#1B1B1B] capitalize font-semibold text-sm rounded-lg shadow-[0px_1px_2px_0px_rgba(9,9,11,0.12),0px_0px_0px_1px_rgba(9,9,11,0.08)]"
               >

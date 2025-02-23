@@ -29,7 +29,7 @@ const EarnReward = () => {
                 <div className="flex items-center justify-center gap-3">
                   <BtnBlue title="Get Started" className="w-[134px] h-[36px]" />
                   <Link
-                    href={"https://t.me/XetraAI"}
+                    href={`${process.env.NEXT_PUBLIC_TELEGRAM}`}
                     target="_blank"
                     className={` bg-get-started group border border-[#09090B/80%] rounded-lg h-[36px] w-[107px] shadow-[0px_1px_2px_0px_rgba(9,9,11,0.12), 0px_0px_0px_1p_rgba(9, 9, 11, 0.08)]`}
                   >

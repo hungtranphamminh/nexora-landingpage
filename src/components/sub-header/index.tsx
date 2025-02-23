@@ -12,19 +12,15 @@ import Link from "next/link";
 // const socials = [telegram, x, medium, github]
 const socials = [
   {
-    link: "https://t.me/XetraAI",
+    link: `${process.env.NEXT_PUBLIC_TELEGRAM}`,
     icon: telegram,
   },
   {
-    link: "https://x.com/XetraAI",
+    link: `${process.env.NEXT_PUBLIC_X}`,
     icon: x,
   },
   {
-    link: "https://docs.xetra.io",
-    icon: github,
-  },
-  {
-    link: "https://dapp.xetra.io",
+    link: `${process.env.NEXT_PUBLIC_DAPP_HOST}`,
     icon: dapp,
   },
 ];

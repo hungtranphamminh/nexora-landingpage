@@ -10,7 +10,7 @@ const BtnBlue = ({
 }) => {
   return (
     <Link
-      href={"https://dapp.xetra.io"}
+      href={`${process.env.NEXT_PUBLIC_DAPP_HOST}`}
       target="_blank"
       className={`${className} p-[2px] rounded-[10px] h-[36px] hover:bg-launch-app group transition-all ease-linear duration-300`}
     >

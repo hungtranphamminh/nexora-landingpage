@@ -12,6 +12,7 @@ import LogicBlocks from "./logic-block";
 import marker from "@/images/screens/marker.svg";
 import Welcome from "./welcom";
 import Templates from "./templates";
+import bgAIDriven from "@/images/bg-ai-driven.png";
 
 const Explore = () => {
   const [hoveredCard, setHoveredCard] = useState<number | null>(null);
@@ -83,28 +84,32 @@ const Explore = () => {
   return (
     <section className="lg:my-[60px]">
       <div className="w-full max-w-[1440px] xl:px-[120px] lg:px-[60px] px-0 h-full mx-auto relative py-6">
-        <div className="w-full lg:h-[702px] bg-explore rounded-[32px] pt-12 px-4 lg:px-0 relative">
-          <h2 className="text-[#0E121B] text-2xl lg:text-[40px] font-semibold text-center">
-            AI-Driven, No-Code dApp Creation Platform
-          </h2>
-          <p className="lg:text-base text-sm text-[#666]  w-full lg:w-[658px] mx-auto text-center my-4 tracking-[-0.21px]">
-            Create dApps in no time using a no-code node editor and Nexora AI
-            chat - define app logic for bots, trades, and token deployment with
-            zero coding.
-          </p>
-          <div className="flex items-center justify-start lg:justify-center gap-3 mb-12">
-            <BtnBlue title="Start Building" className="w-[123px]" />
-            <Link
-              href={"https://dapp.xetra.io/?type=store&tag=All"}
-              target="_blank"
-              className={`w-[169px] bg-get-started group border border-[#09090B/80%] rounded-lg h-[36px] shadow-[0px_1px_2px_0px_rgba(9,9,11,0.12), 0px_0px_0px_1p_rgba(9, 9, 11, 0.08)]`}
-            >
-              <span className="w-full h-full group-hover:bg-black group-hover:text-white transition-all ease-linear duration-300  bg-white font-medium text-sm rounded-lg  flex items-center justify-center">
-                Explore Marketplace
-              </span>
-            </Link>
+        <div className="w-full lg:h-[702px] rounded-[32px] pt-12 px-4 lg:px-0 relative">
+          <Image src={bgAIDriven} alt="bg ai" fill />
+          <div className="relative">
+            <h2 className="text-[#0E121B] text-2xl lg:text-[40px] font-semibold text-center">
+              AI-Driven, No-Code dApp Creation Platform
+            </h2>
+            <p className="lg:text-base text-sm text-[#666]  w-full lg:w-[658px] mx-auto text-center my-4 tracking-[-0.21px]">
+              Create dApps in no time using a no-code node editor and Nexora AI
+              chat - define app logic for bots, trades, and token deployment with
+              zero coding.
+            </p>
+            <div className="flex items-center justify-start lg:justify-center gap-3 mb-12">
+              <BtnBlue title="Start Building" className="w-[123px]" />
+              <Link
+                href={`${process.env.NEXT_PUBLIC_DAPP_HOST}/?type=store&tag=All`}
+                target="_blank"
+                className={`w-[169px] bg-get-started group border border-[#09090B/80%] rounded-lg h-[36px] shadow-[0px_1px_2px_0px_rgba(9,9,11,0.12), 0px_0px_0px_1p_rgba(9, 9, 11, 0.08)]`}
+              >
+                <span className="w-full h-full group-hover:bg-black group-hover:text-white transition-all ease-linear duration-300  bg-white font-medium text-sm rounded-lg  flex items-center justify-center">
+                  Explore Marketplace
+                </span>
+              </Link>
+            </div>
+            <Image src={exploreBg} alt="explore" priority className="w-full" />
           </div>
-          <Image src={exploreBg} alt="explore" priority className="w-full" />
+          
           {/* <Image
             src={explore}
             alt="explore"
