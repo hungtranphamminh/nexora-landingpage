@@ -57,6 +57,7 @@ const Footer = () => {
     },
   ];
 
+  
   const backToTop = () => {
     window.scrollTo(0, 0);
   };

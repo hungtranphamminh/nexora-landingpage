@@ -1,15 +1,14 @@
 "use client";
-import InformationSocial from "@/components/sub-header";
-import Header from "@/components/header";
-import Discover from "@/components/discover";
-import KeyFeature from "@/components/key-feature";
-import Ecosystem from "@/components/ecosystem";
-import Unleashing from "@/components/unleashing";
-import EarnReward from "@/components/earn-reward";
-import Explore from "@/components/explore";
-import Decentralize from "@/components/decentralize";
-import Footer from "@/components/footer";
 import Banner from "@/components/banner";
+import Decentralize from "@/components/decentralize";
+import Discover from "@/components/discover";
+import EarnReward from "@/components/earn-reward";
+import Ecosystem from "@/components/ecosystem";
+import Explore from "@/components/explore";
+import Footer from "@/components/footer";
+import Header from "@/components/header";
+import KeyFeature from "@/components/key-feature";
+import Unleashing from "@/components/unleashing";
 
 export default function Home() {
   return (
